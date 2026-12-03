@@ -1,0 +1,96 @@
+:root {
+  --accent: #0f766e;
+  --accent-soft: #e6f7f4;
+}
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  color: #1f2937;
+  background: #ffffff;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid #cbd5e1;
+}
+.brand {
+  font-weight: bold;
+}
+nav {
+  display: flex;
+  gap: 1rem;
+}
+nav a {
+  color: var(--accent);
+  text-decoration: none;
+}
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+section {
+  margin-bottom: 2rem;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.cards {
+  display: flex;
+  gap: 1rem;
+}
+.card {
+  flex: 1;
+  border: 1px solid var(--accent);
+  background: var(--accent-soft);
+  padding: 1rem;
+}
+label {
+  display: block;
+  margin-top: 0.5rem;
+}
+input {
+  display: block;
+  width: 100%;
+  padding: 0.4rem;
+  margin-top: 0.2rem;
+  box-sizing: border-box;
+}
+button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+footer {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #475569;
+}
+@media (max-width: 40rem) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+  }
+  .cards {
+    flex-direction: column;
+  }
+}
+input, select, button { max-width: 100%; }
+header, main, footer { padding: 0 1rem; }
+input, select, button { max-width: 100%; }
+nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; }
+header, main, footer { padding: 0 1rem; }

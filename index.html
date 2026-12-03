@@ -1,0 +1,82 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <title>Bike Repair Blomme</title>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <div class="brand">Bike Repair Blomme</div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#prices">Prices</a>
+      <a href="#book">Book</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Saturday repair clinic</h1>
+      <p>Bring your bicycle. Leave it working. Beginners welcome.</p>
+      <img src="images/bicycle.png" alt="Line drawing of a bicycle">
+    </section>
+
+    <section id="services">
+      <h2>What we do</h2>
+      <ul>
+        <li>Brakes and cables</li>
+        <li>Tyres and wheels</li>
+        <li>Chain and gears</li>
+      </ul>
+      <button type="button" id="tips-button">Show what to bring</button>
+      <p id="tips" role="status"></p>
+    </section>
+
+    <section id="prices">
+      <h2>Prices</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Check</h3>
+          <p>EUR 10</p>
+        </div>
+        <div class="card">
+          <h3>Small repair</h3>
+          <p>EUR 5</p>
+        </div>
+        <div class="card">
+          <h3>Full service</h3>
+          <p>EUR 45</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="book">
+      <h2>Book a slot</h2>
+      <form id="booking">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" required>
+        <label for="email">Your email</label>
+        <input id="email" email="email" type="text" required>
+        <label for="slot">Time slot</label>
+        <select id="slot" name="slot" required>
+          <option>15:00</option>
+          <option>15:30</option>
+          <option>16:00</option>
+          <option>16:30</option>
+        </select>
+
+        <button type="submit">Book this slot</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+  </main>
+BW-HNHR
+  <footer>
+    <p>Bike Repair Blomme & Co. Nothing is sent or saved.</p>
+  </footer>
+
+</body>
+</html>
